@@ -18,7 +18,7 @@ Análise exploratória e pré-processamento de dados de clientes bancários, inv
 
 ## Como executar
 
-1. Abra o notebook no Google Colab: https://colab.research.google.com/drive/1J_o_1D4kX5yUdprLjn3rH0270vAK-lfh?usp=sharing
+1. Abra o notebook no Google Colab: https://colab.research.google.com/github/fernandapierri98/MVP-An.Dados-FernandaPierri/blob/main/MVP_Oficial_Dados-FERNANDA%20PIERRI.ipynb
 2. Execute todas as células na ordem (**Ambiente de execução → Executar tudo**).
 
 A base é carregada diretamente deste repositório pela URL raw. Não é necessário fazer upload de arquivos nem ter conta no Kaggle.
